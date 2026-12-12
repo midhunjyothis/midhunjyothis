@@ -10,10 +10,11 @@ I started building drones in college and went on to design circuit boards at Flo
 
 ### Core expertise
 
-- Product development in robotics and software
-- Operations management
-- Technical team leadership
-- Python
+![Product Development (Robotics & Software)](https://img.shields.io/badge/Product%20Development%20%28Robotics%20%26%20Software%29-253547?style=flat-square) ![Operations Management](https://img.shields.io/badge/Operations%20Management-253547?style=flat-square) ![Technical Team Leadership](https://img.shields.io/badge/Technical%20Team%20Leadership-253547?style=flat-square) ![Python](https://img.shields.io/badge/Python-253547?style=flat-square)
+
+### Working proficiency
+
+![Infrastructure Delivery](https://img.shields.io/badge/Infrastructure%20Delivery-954331?style=flat-square) ![Business Analytics](https://img.shields.io/badge/Business%20Analytics-954331?style=flat-square) ![Data Analytics](https://img.shields.io/badge/Data%20Analytics-954331?style=flat-square) ![C](https://img.shields.io/badge/C-954331?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-954331?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-954331?style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-954331?style=flat-square)
 
 <!-- Quick Facts -->
 <ul>
