@@ -13,7 +13,7 @@ I started building drones in college and went on to design circuit boards at Flo
 ## Core expertise
 
 <table>
-<thead><tr><th align="left"><h3>SKILL</h3></th><th align="left"><h3>HOW I USE IT</h3></th></tr></thead>
+<thead><tr><th align="left">Skill</th><th align="left">How I use it</th></tr></thead>
 <tbody>
 <tr><td><strong>Product development</strong></td><td>Design drone electronics and build software around field problems.</td></tr>
 <tr><td><strong>Operations management</strong></td><td>Plan work, coordinate resources, and track production and costs.</td></tr>
@@ -29,7 +29,7 @@ I started building drones in college and went on to design circuit boards at Flo
 - **Business analytics**
 - **Data analytics**
 
-**Languages & tools**
+### Languages & tools
 
 ![C](https://img.shields.io/badge/C-394A70?style=for-the-badge&logo=c&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-2563A5?style=for-the-badge&logo=typescript&logoColor=white)
