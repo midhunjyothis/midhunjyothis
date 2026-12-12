@@ -6,27 +6,30 @@ That’s one of the questions behind **Engineer AI**, an independent project I�
 
 I started building drones in college and went on to design circuit boards at Flotanomers. Later, as CEO, I led the teams bringing that work to market.
 
-*Living with Intent* · [My writing](https://www.midhunjyothis.com/blog)
+*Living with Intent*
 
-### Core expertise
+### [My writing ↗](https://www.midhunjyothis.com/blog)
 
-<p>
-  <img alt="Product Development" height="32" src="https://img.shields.io/badge/Product%20Development-193951?style=for-the-badge"> <img alt="Python" height="32" src="https://img.shields.io/badge/Python-193951?style=for-the-badge&amp;logo=python&amp;logoColor=white">
-</p>
+## Core expertise
 
-<p>
-  <img alt="Operations Management" height="32" src="https://img.shields.io/badge/Operations%20Management-193951?style=for-the-badge"> <img alt="Technical Team Leadership" height="32" src="https://img.shields.io/badge/Technical%20Team%20Leadership-193951?style=for-the-badge">
-</p>
+| Skill | How I use it |
+| :--- | :--- |
+| **Product development** | Design drone electronics and build software around field problems. |
+| **Operations management** | Plan work, coordinate resources, and track production and costs. |
+| **Technical team leadership** | Lead engineering teams and mentor people building their first prototypes. |
+| **Python** | Automate data collection, validation, and reporting. |
 
-### Working proficiency
+## Working proficiency
 
-<p>
-  <img alt="Infrastructure Delivery" height="32" src="https://img.shields.io/badge/Infrastructure%20Delivery-14665F?style=for-the-badge"> <img alt="Business Analytics" height="32" src="https://img.shields.io/badge/Business%20Analytics-14665F?style=for-the-badge"> <img alt="Data Analytics" height="32" src="https://img.shields.io/badge/Data%20Analytics-14665F?style=for-the-badge">
-</p>
+**Engineering & analytics**  
+Infrastructure delivery · Business analytics · Data analytics
 
-<p>
-  <img alt="C" height="32" src="https://img.shields.io/badge/C-14665F?style=for-the-badge&amp;logo=c&amp;logoColor=white"> <img alt="TypeScript" height="32" src="https://img.shields.io/badge/TypeScript-14665F?style=for-the-badge&amp;logo=typescript&amp;logoColor=white"> <img alt="SQL" height="32" src="https://img.shields.io/badge/SQL-14665F?style=for-the-badge"> <img alt="Power BI" height="32" src="https://img.shields.io/badge/Power%20BI-14665F?style=for-the-badge">
-</p>
+**Languages & tools**
+
+![C](https://img.shields.io/badge/C-394A70?style=for-the-badge&logo=c&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-2563A5?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-12665F?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge)
 
 <!-- Quick Facts -->
 <ul>
