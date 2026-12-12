@@ -1,10 +1,10 @@
 # Midhun Jyothis
 
-I’m a civil engineer working on the Hampton Roads Bridge–Tunnel Expansion in Virginia. I coordinate utility construction, where a simple question can take several reports to answer. **How much of what we planned actually got built this week?**
+I’m a civil engineer who builds software. When I design a tool or lead a team, I start with one question. **What do people need to know to make the next decision?**
 
-That’s one of the questions behind **Engineer AI**, an independent project I’m developing to help construction teams compare planned work with field records, spot conflicts, and flag delays for review.
+I started building drones in college, designed circuit boards at Flotanomers, and later led the company as CEO. Coordinating utility construction on the Hampton Roads Bridge–Tunnel Expansion taught me how much time teams can spend piecing together what happened in the field.
 
-I started building drones in college and went on to design circuit boards at Flotanomers. Later, as CEO, I led the teams bringing that work to market.
+That experience shapes **Engineer AI**, an independent project I’m developing to help construction teams compare plans with field records and spot delays. My goal is to lead engineering teams that build AI tools people can question, verify, and trust.
 
 *Living with Intent*
 
