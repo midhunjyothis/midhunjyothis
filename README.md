@@ -31,15 +31,20 @@ That experience shapes **Engineer AI**, an independent project I’m developing 
 
 ### Languages & tools
 
-![C](https://img.shields.io/badge/C-394A70?style=for-the-badge&logo=c&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-2563A5?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-12665F?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge)
-
-![Git](https://img.shields.io/badge/Git-C94027?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0069A8?style=for-the-badge)
-![Civil 3D](https://img.shields.io/badge/Civil%203D-315574?style=for-the-badge)
-![AutoCAD](https://img.shields.io/badge/AutoCAD-A51C36?style=for-the-badge)
+<table>
+<tr>
+<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg"><br/><strong>C</strong></td>
+<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg"><br/><strong>TypeScript</strong></td>
+<td align="center" width="125"><img alt="" height="26" src="https://img.shields.io/badge/SQL-12665F?style=for-the-badge"><br/><strong>SQL</strong></td>
+<td align="center" width="125"><img alt="" height="26" src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge"><br/><strong>Power BI</strong></td>
+</tr>
+<tr>
+<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg"><br/><strong>Git</strong></td>
+<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg"><br/><strong>VS Code</strong></td>
+<td align="center" width="125"><img alt="" height="26" src="https://img.shields.io/badge/Civil%203D-315574?style=for-the-badge"><br/><strong>Civil 3D</strong></td>
+<td align="center" width="125"><img alt="" height="26" src="https://img.shields.io/badge/AutoCAD-A51C36?style=for-the-badge"><br/><strong>AutoCAD</strong></td>
+</tr>
+</table>
 
 <!-- Quick Facts -->
 <ul>
