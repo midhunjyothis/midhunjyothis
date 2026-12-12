@@ -1,15 +1,12 @@
-<!-- Header -->
-<h1 align="left">Hi 👋 I'm Midhun Jyothis</h1>
+# Midhun Jyothis
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Strategy;Intelligence;Execution&center=true&width=500&height=50"></a>
-</p>
-<p><strong>Business Strategy Specialist | Data Analyst | Business Intelligence | Artificial Intelligence | Machine Learning | Robotics </strong></p>
+I’m a civil engineer working on the Hampton Roads Bridge–Tunnel Expansion in Virginia. I coordinate utility construction, where a simple question can take several reports to answer. **How much of what we planned actually got built this week?**
 
-<!-- About -->
-<p>
-My way of life is built on disciplined growth, self-learning, and giving 100% to everything I take on. I believe in learning by doing, moving with clarity, and delivering with intent. Every step I’ve taken from engineering to robotics, data, and strategy has been guided by purpose.
-</p>
+That’s one of the questions behind **Engineer AI**, an independent project I’m developing to help construction teams compare planned work with field records, spot conflicts, and flag delays for review.
+
+I started building drones in college and went on to design circuit boards at Flotanomers. Later, as CEO, I led the teams bringing that work to market. These days I work mostly in Python and use TypeScript and SQL to build tools around field data.
+
+*Living with Intent* · [My writing](https://www.midhunjyothis.com/blog)
 
 <!-- Quick Facts -->
 <ul>
