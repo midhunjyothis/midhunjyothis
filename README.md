@@ -36,6 +36,11 @@ That experience shapes **Engineer AI**, an independent project I’m developing 
 ![SQL](https://img.shields.io/badge/SQL-12665F?style=for-the-badge)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge)
 
+![Git](https://img.shields.io/badge/Git-C94027?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-0069A8?style=for-the-badge)
+![Civil 3D](https://img.shields.io/badge/Civil%203D-315574?style=for-the-badge)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-A51C36?style=for-the-badge)
+
 <!-- Quick Facts -->
 <ul>
  <li>🌍 Based in Virginia Beach, USA</li>
