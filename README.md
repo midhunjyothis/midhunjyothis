@@ -21,8 +21,11 @@ I started building drones in college and went on to design circuit boards at Flo
 
 ## Working proficiency
 
-**Engineering & analytics**  
-Infrastructure delivery · Business analytics · Data analytics
+### Engineering & analytics
+
+- **Infrastructure delivery**
+- **Business analytics**
+- **Data analytics**
 
 **Languages & tools**
 
