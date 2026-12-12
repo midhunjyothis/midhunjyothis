@@ -12,12 +12,14 @@ I started building drones in college and went on to design circuit boards at Flo
 
 ## Core expertise
 
-| Skill | How I use it |
-| :--- | :--- |
-| **Product development** | Design drone electronics and build software around field problems. |
-| **Operations management** | Plan work, coordinate resources, and track production and costs. |
-| **Technical team leadership** | Lead engineering teams and mentor people building their first prototypes. |
-| **Python** | Automate data collection, validation, and reporting. |
+<table>
+<thead><tr><th align="left"><h3>SKILL</h3></th><th align="left"><h3>HOW I USE IT</h3></th></tr></thead>
+<tbody>
+<tr><td><strong>Product development</strong></td><td>Design drone electronics and build software around field problems.</td></tr>
+<tr><td><strong>Operations management</strong></td><td>Plan work, coordinate resources, and track production and costs.</td></tr>
+<tr><td><strong>Technical team leadership</strong></td><td>Lead engineering teams and mentor people building their first prototypes.</td></tr>
+<tr><td><strong>Python</strong></td><td>Automate data collection, validation, and reporting.</td></tr>
+</tbody></table>
 
 ## Working proficiency
 
