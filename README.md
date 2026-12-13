@@ -25,9 +25,9 @@ That experience shapes **Engineer AI**, an independent project I’m developing 
 
 ### Engineering & analytics
 
-- **Infrastructure delivery**
-- **Business analytics**
-- **Data analytics**
+- 🏗️ **Infrastructure delivery**
+- 📈 **Business analytics**
+- 📊 **Data analytics**
 
 ## Languages & tools
 
