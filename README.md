@@ -34,7 +34,7 @@ That experience shapes **Engineer AI**, an independent project I’m developing 
 <table>
 <tr>
 <td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg"><br/><strong>TypeScript</strong></td>
-<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg"><br/><strong>C++</strong><br/><sub>Past experience</sub></td>
+<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg"><br/><strong>C++</strong></td>
 <td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/rust-colored.svg"><br/><strong>Rust</strong><br/><sub>Learning</sub></td>
 </tr>
 <tr>
