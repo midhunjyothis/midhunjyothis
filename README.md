@@ -29,17 +29,20 @@ That experience shapes **Engineer AI**, an independent project I’m developing 
 - **Business analytics**
 - **Data analytics**
 
-### Languages & tools
+## Languages & tools
 
 <table>
 <tr>
-<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg"><br/><strong>C</strong></td>
 <td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg"><br/><strong>TypeScript</strong></td>
-<td align="center" width="125"><img alt="" width="36" height="36" src="https://api.iconify.design/mdi/database.svg?color=%23168789"><br/><strong>SQL</strong></td>
-<td align="center" width="125"><img alt="" width="36" height="36" src="https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1068058-Icon-PowerBI"><br/><strong>Power BI</strong></td>
+<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg"><br/><strong>C++</strong><br/><sub>Past experience</sub></td>
+<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/rust-colored.svg"><br/><strong>Rust</strong><br/><sub>Learning</sub></td>
 </tr>
 <tr>
+<td align="center" width="125"><img alt="" width="36" height="36" src="https://api.iconify.design/mdi/database.svg?color=%23168789"><br/><strong>SQL</strong></td>
+<td align="center" width="125"><img alt="" width="36" height="36" src="https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1068058-Icon-PowerBI"><br/><strong>Power BI</strong></td>
 <td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg"><br/><strong>Git</strong></td>
+</tr>
+<tr>
 <td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg"><br/><strong>VS Code</strong></td>
 <td align="center" width="125"><img alt="" width="36" height="36" src="https://damassets.autodesk.net/content/dam/autodesk/www/product-imagery/badge-75x75/simplified-badges/civil-3d-2023-simplified-badge-75x75.png"><br/><strong>Civil 3D</strong></td>
 <td align="center" width="125"><img alt="" width="36" height="36" src="https://damassets.autodesk.net/content/dam/autodesk/www/product-imagery/badge-75x75/simplified-badges/autocad-2023-simplified-badge-75x75.png"><br/><strong>AutoCAD</strong></td>
