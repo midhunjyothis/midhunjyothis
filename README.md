@@ -33,18 +33,18 @@ That experience shapes **Engineer AI**, an independent project I’m developing 
 
 <table>
 <tr>
-<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg"><br/><strong>Python</strong><br/><sub>□□□□□</sub></td>
-<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg"><br/><strong>TypeScript</strong><br/><sub>□□□□□</sub></td>
-<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg"><br/><strong>C++</strong><br/><sub>□□□□□</sub></td>
-<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/rust-colored.svg"><br/><strong>Rust</strong><br/><sub>□□□□□</sub></td>
-<td align="center" width="125"><img alt="" width="36" height="36" src="https://api.iconify.design/mdi/database.svg?color=%23168789"><br/><strong>SQL</strong><br/><sub>□□□□□</sub></td>
+<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg"><br/><strong>Python</strong><br/><sub>🔵🔵🔵🔵⚪</sub></td>
+<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg"><br/><strong>TypeScript</strong><br/><sub>🔵🔵🔵⚪⚪</sub></td>
+<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg"><br/><strong>C++</strong><br/><sub>🔵🔵🔵⚪⚪</sub></td>
+<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/rust-colored.svg"><br/><strong>Rust</strong><br/><sub>🔵⚪⚪⚪⚪</sub></td>
+<td align="center" width="125"><img alt="" width="36" height="36" src="https://api.iconify.design/mdi/database.svg?color=%23168789"><br/><strong>SQL</strong><br/><sub>🔵🔵🔵🔵⚪</sub></td>
 </tr>
 <tr>
-<td align="center" width="125"><img alt="" width="36" height="36" src="https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1068058-Icon-PowerBI"><br/><strong>Power BI</strong><br/><sub>□□□□□</sub></td>
-<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg"><br/><strong>Git</strong><br/><sub>□□□□□</sub></td>
-<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg"><br/><strong>VS Code</strong><br/><sub>□□□□□</sub></td>
-<td align="center" width="125"><img alt="" width="36" height="36" src="https://damassets.autodesk.net/content/dam/autodesk/www/product-imagery/badge-75x75/simplified-badges/civil-3d-2023-simplified-badge-75x75.png"><br/><strong>Civil 3D</strong><br/><sub>□□□□□</sub></td>
-<td align="center" width="125"><img alt="" width="36" height="36" src="https://damassets.autodesk.net/content/dam/autodesk/www/product-imagery/badge-75x75/simplified-badges/autocad-2023-simplified-badge-75x75.png"><br/><strong>AutoCAD</strong><br/><sub>□□□□□</sub></td>
+<td align="center" width="125"><img alt="" width="36" height="36" src="https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1068058-Icon-PowerBI"><br/><strong>Power BI</strong><br/><sub>🔵🔵🔵🔵⚪</sub></td>
+<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg"><br/><strong>Git</strong><br/><sub>🔵🔵🔵⚪⚪</sub></td>
+<td align="center" width="125"><img alt="" height="36" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg"><br/><strong>VS Code</strong><br/><sub>🔵🔵🔵🔵⚪</sub></td>
+<td align="center" width="125"><img alt="" width="36" height="36" src="https://damassets.autodesk.net/content/dam/autodesk/www/product-imagery/badge-75x75/simplified-badges/civil-3d-2023-simplified-badge-75x75.png"><br/><strong>Civil 3D</strong><br/><sub>🔵🔵🔵⚪⚪</sub></td>
+<td align="center" width="125"><img alt="" width="36" height="36" src="https://damassets.autodesk.net/content/dam/autodesk/www/product-imagery/badge-75x75/simplified-badges/autocad-2023-simplified-badge-75x75.png"><br/><strong>AutoCAD</strong><br/><sub>🔵🔵🔵🔵⚪</sub></td>
 </tr>
 </table>
 
