@@ -13,7 +13,7 @@ That experience shapes **Engineer AI**, an independent project I’m developing 
 ## Core expertise
 
 <table>
-<thead><tr><th align="left"><h3>Skill</h3></th><th align="left"><h3>How I use it</h3></th></tr></thead>
+<thead><tr><th align="center"><h3 align="center">SKILL</h3></th><th align="center"><h3 align="center">HOW I USE IT</h3></th></tr></thead>
 <tbody>
 <tr><td><strong>Product development</strong></td><td>Design drone electronics and build software around field problems.</td></tr>
 <tr><td><strong>Operations management</strong></td><td>Plan work, coordinate resources, and track production and costs.</td></tr>
