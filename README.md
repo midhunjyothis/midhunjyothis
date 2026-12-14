@@ -1,6 +1,6 @@
 # Midhun Jyothis
 
-I’m a civil engineer who builds software. When I design a tool or lead a team, I start with one question. **What do people need to know to make the next decision?**
+I’m a civil engineer who also builds software during leisure time. When I design a tool or lead a team, I start with one question. **What do people need to know to make the next decision?**
 
 I started building drones in college, Strategised large scale drone survey at Flotanomers, and later led the company as CEO. Coordinating utility construction on the Hampton Roads Bridge–Tunnel Expansion taught me how much time teams can spend piecing together what happened in the field.
 
